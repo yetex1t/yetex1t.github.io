@@ -3,6 +3,12 @@ title: Projects
 date: 2026-05-12 15:17:14
 ---
 
+## UESTCLink
+
+An automatic login tool for the UESTC campus network.
+
+View on [GitHub](https://github.com/yetex1t/uestclink).
+
 ## SyncDeck
 
 A lightweight desktop client for Syncthing.
